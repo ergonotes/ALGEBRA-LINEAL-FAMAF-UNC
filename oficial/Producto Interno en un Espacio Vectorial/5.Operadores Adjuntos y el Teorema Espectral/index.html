@@ -16,7 +16,7 @@
         <link rel="prev" href="../4.Ortogonalidad%2C%20Descomposici%C3%B3n%20Geom%C3%A9trica%20y%20Proyecciones/">
       
       
-        <link rel="next" href="../Demostraciones/D-Criterio%20de%20Simetr%C3%ADa%20para%20Operadores/">
+        <link rel="next" href="../Teorema%20Espectral%20para%20Matrices%20Sim%C3%A9tricas/">
       
       
         
@@ -5427,6 +5427,8 @@
       
         
       
+        
+      
     
     
     
@@ -5741,32 +5743,38 @@
   
 </li>
       
-        <li class="md-nav__item">
-  <a href="#corolario-teorema-espectral-para-matrices-simetricas" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Corolario: Teorema Espectral para Matrices Simétricas
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#demostracion" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Demostración
-      
-    </span>
-  </a>
-  
-</li>
-      
     </ul>
   
 </nav>
       
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Teorema%20Espectral%20para%20Matrices%20Sim%C3%A9tricas/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Teorema Espectral para Matrices Simétricas
+  
+
+    
+  </span>
+  
+  
+
+      </a>
     </li>
   
 
@@ -5830,10 +5838,10 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_9_6" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_9_7" >
         
           
-          <label class="md-nav__link" for="__nav_3_9_6" id="__nav_3_9_6_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_3_9_7" id="__nav_3_9_7_label" tabindex="0">
             
   
   
@@ -5851,8 +5859,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_3_9_6_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_3_9_6">
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_3_9_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_9_7">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -6400,10 +6408,10 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_9_7" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_9_8" >
         
           
-          <label class="md-nav__link" for="__nav_3_9_7" id="__nav_3_9_7_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_3_9_8" id="__nav_3_9_8_label" tabindex="0">
             
   
   
@@ -6421,8 +6429,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_3_9_7_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_3_9_7">
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_3_9_8_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_9_8">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -7779,28 +7787,6 @@
   
 </li>
       
-        <li class="md-nav__item">
-  <a href="#corolario-teorema-espectral-para-matrices-simetricas" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Corolario: Teorema Espectral para Matrices Simétricas
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#demostracion" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Demostración
-      
-    </span>
-  </a>
-  
-</li>
-      
     </ul>
   
 </nav>
@@ -7891,39 +7877,7 @@
 <p>...
 ...
 ...
-...
-Este es el corolario final, la versión "de bolsillo" del Teorema Espectral. Es la traducción directa de toda esa teoría abstracta de operadores y espacios vectoriales al lenguaje práctico de las matrices con el que vas a trabajar en los ejercicios numéricos.</p>
-<p>Aquí tienes la formalización de tu apunte, junto con la demostración que une todas las piezas del rompecabezas.</p>
-<h3 id="corolario-teorema-espectral-para-matrices-simetricas"><strong>Corolario: Teorema Espectral para Matrices Simétricas</strong><a class="headerlink" href="#corolario-teorema-espectral-para-matrices-simetricas" title="Permanent link">&para;</a></h3>
-<p><strong>Enunciado.</strong> Sea <span class="arithmatex">\(A \in \mathbb{R}^{n \times n}\)</span> una matriz cuadrada con coeficientes reales. Si <span class="arithmatex">\(A\)</span> es una <strong>matriz simétrica</strong> (<span class="arithmatex">\(A = A^t\)</span>), entonces existe una <strong>matriz ortogonal</strong> <span class="arithmatex">\(P\)</span> (es decir, que cumple <span class="arithmatex">\(P^{-1} = P^t\)</span>) tal que el producto:</p>
-<div class="arithmatex">\[P^t \cdot A \cdot P\]</div>
-<p>da como resultado una <strong>matriz diagonal</strong>.</p>
-<p><em>(Nota de estudio: A este proceso se lo llama <strong>diagonalización ortogonal</strong>. La matriz <span class="arithmatex">\(P\)</span> estará formada en sus columnas por los autovectores ortonormales, y la matriz diagonal resultante tendrá en su diagonal principal a los autovalores de <span class="arithmatex">\(A\)</span>).</em></p>
-<h3 id="demostracion"><strong>Demostración</strong><a class="headerlink" href="#demostracion" title="Permanent link">&para;</a></h3>
-<p>Este corolario se demuestra simplemente encadenando los tres últimos teoremas que vimos.</p>
-<p><strong>Paso 1: Del mundo de las matrices al mundo de las transformaciones</strong></p>
-<p>Consideremos el espacio vectorial <span class="arithmatex">\(\mathbb{R}^n\)</span> provisto de su producto interno canónico (el producto escalar de toda la vida).</p>
-<p>Definimos la transformación lineal <span class="arithmatex">\(T: \mathbb{R}^n \to \mathbb{R}^n\)</span> dada por la multiplicación por la matriz <span class="arithmatex">\(A\)</span>, es decir, <span class="arithmatex">\(T(x) = A \cdot x\)</span>.</p>
-<p>En la base canónica (que llamaremos <span class="arithmatex">\(E\)</span>), la matriz asociada a esta transformación es exactamente <span class="arithmatex">\(A\)</span>:</p>
-<div class="arithmatex">\[[T]_E = A\]</div>
-<p><strong>Paso 2: Aplicar la equivalencia de autoadjuntos</strong></p>
-<p>Como la base canónica <span class="arithmatex">\(E\)</span> es una Base Ortonormal (BON), y por hipótesis nuestra matriz <span class="arithmatex">\(A\)</span> es simétrica (<span class="arithmatex">\(A = A^t\)</span>), podemos invocar la <strong>Proposición de Equivalencia</strong>. Esta proposición nos asegura que si la matriz en una BON es simétrica, entonces el operador <span class="arithmatex">\(T\)</span> es <strong>autoadjunto</strong> (<span class="arithmatex">\(T = T^*\)</span>).</p>
-<p><strong>Paso 3: Invocar el Teorema Espectral</strong></p>
-<p>Como acabamos de confirmar que <span class="arithmatex">\(T\)</span> es autoadjunto, el <strong>Teorema Espectral</strong> entra en acción y nos garantiza que existe una nueva base ortonormal <span class="arithmatex">\(\beta\)</span> formada íntegramente por autovectores de <span class="arithmatex">\(T\)</span>.</p>
-<p>En esta nueva base <span class="arithmatex">\(\beta\)</span>, la matriz asociada al operador será una matriz diagonal <span class="arithmatex">\(D\)</span>:</p>
-<div class="arithmatex">\[[T]_\beta = D\]</div>
-<p><strong>Paso 4: El Cambio de Base</strong></p>
-<p>Por la teoría básica de cambio de base, sabemos que podemos relacionar la matriz en la base <span class="arithmatex">\(E\)</span> (nuestra matriz <span class="arithmatex">\(A\)</span>) con la matriz en la base <span class="arithmatex">\(\beta\)</span> (nuestra matriz diagonal <span class="arithmatex">\(D\)</span>) mediante una matriz de cambio de base <span class="arithmatex">\(P\)</span>, usando la fórmula:</p>
-<div class="arithmatex">\[D = P^{-1} \cdot A \cdot P\]</div>
-<p><em>(Donde las columnas de <span class="arithmatex">\(P\)</span> son exactamente los vectores de la base <span class="arithmatex">\(\beta\)</span> escritos en coordenadas de la base canónica).</em></p>
-<p><strong>Paso 5: La estocada final</strong></p>
-<p>Aquí es donde entra el <strong>Corolario de Matrices de Cambio de Base</strong>.</p>
-<p>La matriz <span class="arithmatex">\(P\)</span> representa el cambio de base entre la base <span class="arithmatex">\(\beta\)</span> y la base canónica <span class="arithmatex">\(E\)</span>. Como <strong>ambas bases son ortonormales</strong> (la base canónica siempre lo es, y <span class="arithmatex">\(\beta\)</span> lo es gracias al Teorema Espectral), la matriz <span class="arithmatex">\(P\)</span> resulta ser una <strong>matriz ortogonal</strong>.</p>
-<p>Esto significa que calcular su inversa es tan simple como trasponerla:</p>
-<div class="arithmatex">\[P^{-1} = P^t\]</div>
-<p>Sustituyendo esto en la ecuación de cambio de base del Paso 4, obtenemos el resultado final deseado:</p>
-<div class="arithmatex">\[D = P^t \cdot A \cdot P\]</div>
-<p>Como <span class="arithmatex">\(D\)</span> es diagonal, hemos demostrado que <span class="arithmatex">\(P^t \cdot A \cdot P\)</span> es una matriz diagonal. <span class="arithmatex">\(\blacksquare\)</span></p>
+... </p>
 
 
 
@@ -7946,7 +7900,7 @@ Este es el corolario final, la versión "de bolsillo" del Teorema Espectral. Es 
     <span class="md-icon" title="Last update">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-timeago" title="July 13, 2026 11:59:01 UTC"><span class="timeago" datetime="2026-07-13T11:59:01+00:00" locale="en"></span></span><span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-iso_date" title="July 13, 2026 11:59:01 UTC">2026-07-13</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-timeago" title="November 20, 2026 17:33:59 UTC"><span class="timeago" datetime="2026-11-20T17:33:59+00:00" locale="en"></span></span><span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-iso_date" title="November 20, 2026 17:33:59 UTC">2026-11-20</span>
   </span>
 
     
@@ -8278,13 +8232,13 @@ Este es el corolario final, la versión "de bolsillo" del Teorema Espectral. Es 
         
         
           
-          <a href="../Demostraciones/D-Criterio%20de%20Simetr%C3%ADa%20para%20Operadores/" class="md-footer__link md-footer__link--next" aria-label="Next: D Criterio de Simetría para Operadores">
+          <a href="../Teorema%20Espectral%20para%20Matrices%20Sim%C3%A9tricas/" class="md-footer__link md-footer__link--next" aria-label="Next: Teorema Espectral para Matrices Simétricas">
             <div class="md-footer__title">
               <span class="md-footer__direction">
                 Next
               </span>
               <div class="md-ellipsis">
-                D Criterio de Simetría para Operadores
+                Teorema Espectral para Matrices Simétricas
               </div>
             </div>
             <div class="md-footer__button md-icon">
