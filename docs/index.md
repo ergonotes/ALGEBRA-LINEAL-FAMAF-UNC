@@ -1,35 +1,36 @@
 # Álgebra Lineal — FAMAF UNC
 
 $$
-A = P D P^{-1} = 
-\begin{bmatrix} 
-\mathbf{v}_1 & \cdots & \mathbf{v}_n 
+A = P D P^{-1} =
+\begin{bmatrix}
+\mathbf{v}_1 & \cdots & \mathbf{v}_n
 \end{bmatrix}
-\begin{bmatrix} 
-\lambda_1 & & 0 \\ 
-& \ddots & \\ 
-0 & & \lambda_n 
+\begin{bmatrix}
+\lambda_1 & & 0 \\
+& \ddots & \\
+0 & & \lambda_n
 \end{bmatrix}
-\begin{bmatrix} 
-\mathbf{v}_1 & \cdots & \mathbf{v}_n 
+\begin{bmatrix}
+\mathbf{v}_1 & \cdots & \mathbf{v}_n
 \end{bmatrix}^{-1}
 $$
 
 Plataforma colaborativa de apuntes, teoría y ejercicios para la materia **Álgebra Lineal (Álgebra II)** de FAMAF - UNC.
 
 ---
+
 ### **Secciones**
 
-* 🏛️ **Oficial:** Apuntes teóricos, definiciones y demostraciones estructuradas según el programa de la materia. Previamente aprobados por administrador, o designados (contactar al administrador para ser designado)
-* 🤝 **Comunidad:** Aportes de estudiantes, o cualquiera con una cuenta de GitHub.
+- 🏛️ **Oficial:** Apuntes teóricos, definiciones y demostraciones estructuradas según el programa de la materia. Previamente aprobados por administrador, o designados (contactar al administrador para ser designado)
+- 🤝 **Comunidad:** Aportes de estudiantes, o cualquiera con una cuenta de GitHub.
 
 ---
 
 ### **Herramientas y Recursos**
 
-* **[Conversor LaTeX (OCR)](ocr.md):** Convierte capturas o fotos de fórmulas manuscritas a código LaTeX listo para usar.
-* **[Índice de Temas](tags.md):** Buscador y filtro de apuntes por etiquetas.
-* **[Guía de Contribución](contribution-guide.md):** Guía práctica para proponer mejoras o crear nuevos apuntes.
+- **[Conversor LaTeX (OCR)](ocr.md):** Convierte capturas o fotos de fórmulas manuscritas a código LaTeX listo para usar.
+- **[Índice de Temas](tags.md):** Buscador y filtro de apuntes por etiquetas.
+- **[Guía de Contribución](contribution-guide.md):** Guía práctica para proponer mejoras o crear nuevos apuntes.
 
 ---
 
