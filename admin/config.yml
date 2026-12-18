@@ -4,7 +4,7 @@ backend:
   name: github
   repo: ergonotes/ALGEBRA-LINEAL-FAMAF-UNC
   branch: main
-  base_url: https://decap-proxy.tomycaruso.workers.dev
+  base_url: https://decap-proxy.ergonotes.workers.dev
   open_authoring: true
 slug:
   encoding: ascii

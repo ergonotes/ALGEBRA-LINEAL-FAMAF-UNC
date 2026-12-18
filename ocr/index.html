@@ -7917,12 +7917,12 @@
 <p>Esta es una herramienta experimental integrada directamente en la página para facilitar la transcripción de fotos de apuntes, matrices y demostraciones a código LaTeX y lenguaje natural. El resultado te lo entregará formateado y listo para copiar y pegar en tu editor.</p>
 <div class="admonition warning">
 <p class="admonition-title">Límites de uso diario</p>
-<p>Actualmente, el motor de inteligencia artificial funciona bajo un esquema gratuito. Esto significa que hay una <strong>cantidad limitada de peticiones</strong>, por lo que es posible que el servidor devuelva un mensaje de error temporal ante picos de demanda.</p>
 </div>
+<p>Actualmente, el motor de inteligencia artificial funciona bajo un esquema gratuito. Esto significa que hay una <strong>cantidad limitada de peticiones</strong>, por lo que es posible que el servidor devuelva un mensaje de error temporal ante picos de demanda.</p>
 <div class="admonition success">
 <p class="admonition-title">El futuro del proyecto</p>
-<p>Si la herramienta resulta de utilidad, recibe el apoyo esperado y vemos que la adopción aumenta, la idea es mejorar la integración e invertir en una infraestructura sin límites de peticiones.</p>
 </div>
+<p>Si la herramienta resulta de utilidad, recibe el apoyo esperado y vemos que la adopción aumenta, la idea es mejorar la integración e invertir en una infraestructura sin límites de peticiones.</p>
 <hr />
 <div class="ocr-container" style="border: 1px solid var(--md-default-fg-color--lightest); padding: 1.5rem; border-radius: 8px; margin-top: 1.5rem; background-color: var(--md-default-bg-color);">
 
@@ -7932,6 +7932,7 @@
     <p style="margin: 0; font-size: 0.85em; color: var(--md-default-fg-color--light);">o hacé clic para buscar en tu compu</p>
 
     <input type="file" id="imageInput" accept="image/*" style="display: none;">
+
   </div>
 
   <div id="previewContainer" style="display: none; text-align: center; margin-bottom: 1rem;">
@@ -7939,7 +7940,7 @@
     <p id="fileName" style="font-size: 0.85em; color: var(--md-default-fg-color--light); margin-top: 0.5rem;"></p>
   </div>
 
-  <button id="convertBtn" class="md-button md-button--primary" style="width: 100%;" disabled>Procesar Imagen</button>
+<button id="convertBtn" class="md-button md-button--primary" style="width: 100%;" disabled>Procesar Imagen</button>
 
   <p id="loadingText" style="display: none; margin-top: 1rem; color: var(--md-primary-fg-color); text-align: center; font-weight: bold;">
     <span class="twemoji">
@@ -7976,7 +7977,7 @@
           const autoName = `captura_portapapeles_${date.getHours()}${date.getMinutes()}${date.getSeconds()}.png`;
           const renamedFile = new File([file], autoName, { type: file.type });
           handleFile(renamedFile);
-          break; 
+          break;
         }
       }
     });
@@ -8030,7 +8031,7 @@
       reader.readAsDataURL(file);
     }
 
-    if (!btn) return; 
+    if (!btn) return;
     btn.addEventListener("click", async function() {
       if (!currentFile) return;
 
@@ -8043,7 +8044,7 @@
       formData.append("image", currentFile);
 
       try {
-        const workerUrl = "https://latex-conversor-1.tomycaruso.workers.dev";
+        const workerUrl = "https://latex-conversor-1.ergonotes.workers.dev";
 
         const response = await fetch(workerUrl, {
           method: "POST",
@@ -8088,7 +8089,7 @@
     <span class="md-icon" title="Last update">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-timeago" title="May 3, 2026 22:08:40 UTC"><span class="timeago" datetime="2026-05-03T22:08:40+00:00" locale="en"></span></span><span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-iso_date" title="May 3, 2026 22:08:40 UTC">2026-05-03</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-timeago" title="December 17, 2026 21:24:05 UTC"><span class="timeago" datetime="2026-12-17T21:24:05+00:00" locale="en"></span></span><span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-iso_date" title="December 17, 2026 21:24:05 UTC">2026-12-17</span>
   </span>
 
     
@@ -8446,7 +8447,7 @@
       Infraestructura bajo licencia AGPLv3. <br>
 Los apuntes se distribuyen bajo <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank">CC BY-NC-SA 4.0</a>. <br>
 ERGO no se responsabiliza por el contenido subido por terceros en la sección Comunidad. <br><br>
-☕ <strong>¿Te sirvió el sitio?</strong> Podés <a href="https://cafecito.app/ergonotes" target="_blank">colaborar con el mantenimiento del servidor acá</a>. 
+☕ <strong>¿Te sirvió el sitio?</strong> Podés <a href="https://cafecito.app/ergonotes" target="_blank">colaborar con el mantenimiento del servidor acá</a>.
 
     </div>
   
